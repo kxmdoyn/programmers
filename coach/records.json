@@ -1,0 +1,38 @@
+{
+  "app": "ai-coding-coach-lite",
+  "kind": "records",
+  "version": 1,
+  "updatedAt": "2026-12-14T01:29:57.387Z",
+  "manual": {
+    "programmers:12915": {
+      "status": "doing",
+      "memo": "",
+      "updatedAt": "2026-11-20T05:17:59.895Z"
+    },
+    "programmers:42840": {
+      "status": "doing",
+      "memo": "",
+      "updatedAt": "2026-11-18T01:49:50.209Z"
+    },
+    "programmers:42889": {
+      "status": "review",
+      "memo": "",
+      "updatedAt": "2026-11-23T02:35:42.568Z",
+      "solvedAt": "2026-11-23T02:35:42.568Z"
+    },
+    "programmers:68644": {
+      "status": "review",
+      "memo": "",
+      "updatedAt": "2026-11-18T04:56:57.764Z",
+      "feel": "hard",
+      "solvedAt": "2026-11-18T04:56:57.764Z"
+    },
+    "programmers:181947": {
+      "status": "done",
+      "memo": "",
+      "updatedAt": "2026-12-02T01:29:40.522Z",
+      "solvedAt": "2026-12-02T01:29:40.522Z"
+    }
+  },
+  "timers": {}
+}
