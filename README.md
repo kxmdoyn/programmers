@@ -16,7 +16,7 @@
 <!-- AUTO:START -->
 <div align="center">
 
-<img src="https://img.shields.io/badge/solved-47%EB%AC%B8%EC%A0%9C-1BBAFF?style=flat-square" /> <img src="https://img.shields.io/badge/%ED%92%80%EC%9D%B4%ED%95%9C%20%EB%82%A0-9%EC%9D%BC-47C84C?style=flat-square" /> <img src="https://img.shields.io/badge/%EC%97%B0%EC%86%8D-1%EC%9D%BC%20%F0%9F%94%A5-FF7A00?style=flat-square" /> <img src="https://img.shields.io/badge/%EC%B5%9C%EA%B7%BC%20%ED%92%80%EC%9D%B4-2026--12--16-8B95A1?style=flat-square" />
+<img src="https://img.shields.io/badge/solved-48%EB%AC%B8%EC%A0%9C-1BBAFF?style=flat-square" /> <img src="https://img.shields.io/badge/%ED%92%80%EC%9D%B4%ED%95%9C%20%EB%82%A0-10%EC%9D%BC-47C84C?style=flat-square" /> <img src="https://img.shields.io/badge/%EC%97%B0%EC%86%8D-2%EC%9D%BC%20%F0%9F%94%A5-FF7A00?style=flat-square" /> <img src="https://img.shields.io/badge/%EC%B5%9C%EA%B7%BC%20%ED%92%80%EC%9D%B4-2026--12--17-8B95A1?style=flat-square" />
 
 </div>
 
@@ -24,7 +24,7 @@
 
 | 레벨 | 문제 수 | |
 |:---:|:---:|---|
-| <img src="https://img.shields.io/badge/-Lv.0-8B95A1?style=flat-square" /> | **17** | 🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜ |
+| <img src="https://img.shields.io/badge/-Lv.0-8B95A1?style=flat-square" /> | **18** | 🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜ |
 | <img src="https://img.shields.io/badge/-Lv.1-1BBAFF?style=flat-square" /> | **28** | 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 |
 | <img src="https://img.shields.io/badge/-Lv.2-47C84C?style=flat-square" /> | **2** | 🟦⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
 
@@ -36,18 +36,19 @@
 | 11/23 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | 11/30 | ⬜ | ⬜ | 🟩 | 🟢 | ⬜ | ⬜ | ⬜ |
 | 12/07 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| 12/14 | 🟩 | ⬜ | 🟢 | 　 | 　 | 　 | 　 |
+| 12/14 | 🟩 | ⬜ | 🟢 | 🟢 | 　 | 　 | 　 |
 
 <sub>🟢 1~2문제 · 🟩 3문제 이상 · ⬜ 쉰 날</sub>
 
 ## 🏷️ 많이 푼 유형
 
-`연습문제 16` · `코딩 기초 트레이닝 16` · `PCCE 기출문제 2` · `완전탐색 2` · `2017 팁스타운 1` · `2021 카카오 채용연계형 인턴십 1` · `SELECT 1` · `스택/큐 1`
+`코딩 기초 트레이닝 17` · `연습문제 16` · `PCCE 기출문제 2` · `완전탐색 2` · `2017 팁스타운 1` · `2021 카카오 채용연계형 인턴십 1` · `SELECT 1` · `스택/큐 1`
 
 ## 🕒 최근 풀이
 
 | 날짜 | 레벨 | 문제 | 유형 | 풀이 |
 |:---:|:---:|---|---|:---:|
+| 12.17 | <img src="https://img.shields.io/badge/-Lv.0-8B95A1?style=flat-square" /> | [n보다 커질 때까지 더하기](https://school.programmers.co.kr/learn/courses/30/lessons/181884) | 코딩 기초 트레이닝 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/0/181884.%E2%80%85n%EB%B3%B4%EB%8B%A4%E2%80%85%EC%BB%A4%EC%A7%88%E2%80%85%EB%95%8C%EA%B9%8C%EC%A7%80%E2%80%85%EB%8D%94%ED%95%98%EA%B8%B0/n%EB%B3%B4%EB%8B%A4%E2%80%85%EC%BB%A4%EC%A7%88%E2%80%85%EB%95%8C%EA%B9%8C%EC%A7%80%E2%80%85%EB%8D%94%ED%95%98%EA%B8%B0.py) |
 | 12.16 | <img src="https://img.shields.io/badge/-Lv.2-47C84C?style=flat-square" /> | [올바른 괄호](https://school.programmers.co.kr/learn/courses/30/lessons/12909) | 스택/큐 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/12909.%E2%80%85%EC%98%AC%EB%B0%94%EB%A5%B8%E2%80%85%EA%B4%84%ED%98%B8/%EC%98%AC%EB%B0%94%EB%A5%B8%E2%80%85%EA%B4%84%ED%98%B8.py) |
 | 12.16 | <img src="https://img.shields.io/badge/-Lv.2-47C84C?style=flat-square" /> | [짝지어 제거하기](https://school.programmers.co.kr/learn/courses/30/lessons/12973) | 2017 팁스타운 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/12973.%E2%80%85%EC%A7%9D%EC%A7%80%EC%96%B4%E2%80%85%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0/%EC%A7%9D%EC%A7%80%EC%96%B4%E2%80%85%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0.py) |
 | 12.14 | <img src="https://img.shields.io/badge/-Lv.1-1BBAFF?style=flat-square" /> | [문자열 내림차순으로 배치하기](https://school.programmers.co.kr/learn/courses/30/lessons/12917) | 연습문제 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/12917.%E2%80%85%EB%AC%B8%EC%9E%90%EC%97%B4%E2%80%85%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C%EC%9C%BC%EB%A1%9C%E2%80%85%EB%B0%B0%EC%B9%98%ED%95%98%EA%B8%B0/%EB%AC%B8%EC%9E%90%EC%97%B4%E2%80%85%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C%EC%9C%BC%EB%A1%9C%E2%80%85%EB%B0%B0%EC%B9%98%ED%95%98%EA%B8%B0.py) |
@@ -57,15 +58,15 @@
 | 12.03 | <img src="https://img.shields.io/badge/-Lv.1-1BBAFF?style=flat-square" /> | [가운데 글자 가져오기](https://school.programmers.co.kr/learn/courses/30/lessons/12903) | 연습문제 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/12903.%E2%80%85%EA%B0%80%EC%9A%B4%EB%8D%B0%E2%80%85%EA%B8%80%EC%9E%90%E2%80%85%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0/%EA%B0%80%EC%9A%B4%EB%8D%B0%E2%80%85%EA%B8%80%EC%9E%90%E2%80%85%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0.py) |
 | 12.02 | <img src="https://img.shields.io/badge/-Lv.1-1BBAFF?style=flat-square" /> | [나누어 떨어지는 숫자 배열](https://school.programmers.co.kr/learn/courses/30/lessons/12910) | 연습문제 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/12910.%E2%80%85%EB%82%98%EB%88%84%EC%96%B4%E2%80%85%EB%96%A8%EC%96%B4%EC%A7%80%EB%8A%94%E2%80%85%EC%88%AB%EC%9E%90%E2%80%85%EB%B0%B0%EC%97%B4/%EB%82%98%EB%88%84%EC%96%B4%E2%80%85%EB%96%A8%EC%96%B4%EC%A7%80%EB%8A%94%E2%80%85%EC%88%AB%EC%9E%90%E2%80%85%EB%B0%B0%EC%97%B4.py) |
 | 12.02 | <img src="https://img.shields.io/badge/-Lv.1-1BBAFF?style=flat-square" /> | [두 정수 사이의 합](https://school.programmers.co.kr/learn/courses/30/lessons/12912) | 연습문제 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/12912.%E2%80%85%EB%91%90%E2%80%85%EC%A0%95%EC%88%98%E2%80%85%EC%82%AC%EC%9D%B4%EC%9D%98%E2%80%85%ED%95%A9/%EB%91%90%E2%80%85%EC%A0%95%EC%88%98%E2%80%85%EC%82%AC%EC%9D%B4%EC%9D%98%E2%80%85%ED%95%A9.py) |
-| 12.02 | <img src="https://img.shields.io/badge/-Lv.1-1BBAFF?style=flat-square" /> | [이상한 문자 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/12930) | 연습문제 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/12930.%E2%80%85%EC%9D%B4%EC%83%81%ED%95%9C%E2%80%85%EB%AC%B8%EC%9E%90%E2%80%85%EB%A7%8C%EB%93%A4%EA%B8%B0/%EC%9D%B4%EC%83%81%ED%95%9C%E2%80%85%EB%AC%B8%EC%9E%90%E2%80%85%EB%A7%8C%EB%93%A4%EA%B8%B0.py) |
 
 ## 📚 전체 목록
 
 <details>
-<summary><b>Lv.0</b> · 17문제</summary>
+<summary><b>Lv.0</b> · 18문제</summary>
 
 | 날짜 | 레벨 | 문제 | 유형 | 풀이 |
 |:---:|:---:|---|---|:---:|
+| 12.17 | <img src="https://img.shields.io/badge/-Lv.0-8B95A1?style=flat-square" /> | [n보다 커질 때까지 더하기](https://school.programmers.co.kr/learn/courses/30/lessons/181884) | 코딩 기초 트레이닝 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/0/181884.%E2%80%85n%EB%B3%B4%EB%8B%A4%E2%80%85%EC%BB%A4%EC%A7%88%E2%80%85%EB%95%8C%EA%B9%8C%EC%A7%80%E2%80%85%EB%8D%94%ED%95%98%EA%B8%B0/n%EB%B3%B4%EB%8B%A4%E2%80%85%EC%BB%A4%EC%A7%88%E2%80%85%EB%95%8C%EA%B9%8C%EC%A7%80%E2%80%85%EB%8D%94%ED%95%98%EA%B8%B0.py) |
 | 11.23 | <img src="https://img.shields.io/badge/-Lv.0-8B95A1?style=flat-square" /> | [문자열 뒤집기](https://school.programmers.co.kr/learn/courses/30/lessons/181905) | 코딩 기초 트레이닝 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/0/181905.%E2%80%85%EB%AC%B8%EC%9E%90%EC%97%B4%E2%80%85%EB%92%A4%EC%A7%91%EA%B8%B0/%EB%AC%B8%EC%9E%90%EC%97%B4%E2%80%85%EB%92%A4%EC%A7%91%EA%B8%B0.py) |
 | 11.23 | <img src="https://img.shields.io/badge/-Lv.0-8B95A1?style=flat-square" /> | [n의 배수](https://school.programmers.co.kr/learn/courses/30/lessons/181937) | 코딩 기초 트레이닝 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/0/181937.%E2%80%85n%EC%9D%98%E2%80%85%EB%B0%B0%EC%88%98/n%EC%9D%98%E2%80%85%EB%B0%B0%EC%88%98.py) |
 | 11.23 | <img src="https://img.shields.io/badge/-Lv.0-8B95A1?style=flat-square" /> | [홀짝 구분하기](https://school.programmers.co.kr/learn/courses/30/lessons/181944) | 코딩 기초 트레이닝 | [<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />](%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/0/181944.%E2%80%85%ED%99%80%EC%A7%9D%E2%80%85%EA%B5%AC%EB%B6%84%ED%95%98%EA%B8%B0/%ED%99%80%EC%A7%9D%E2%80%85%EA%B5%AC%EB%B6%84%ED%95%98%EA%B8%B0.py) |
@@ -132,5 +133,5 @@
 
 </details>
 
-<sub>마지막 갱신 2026-12-16 · 이 영역은 GitHub Actions가 자동으로 만듭니다.</sub>
+<sub>마지막 갱신 2026-12-17 · 이 영역은 GitHub Actions가 자동으로 만듭니다.</sub>
 <!-- AUTO:END -->
