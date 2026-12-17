@@ -3,4 +3,5 @@ def solution(numbers, n):
     for i in numbers :
         a += i
         if a > n :
-            return a
+            break
+    return a
