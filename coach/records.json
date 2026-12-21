@@ -2,7 +2,7 @@
   "app": "ai-coding-coach-lite",
   "kind": "records",
   "version": 1,
-  "updatedAt": "2026-12-14T01:29:57.387Z",
+  "updatedAt": "2026-12-21T02:32:27.822Z",
   "manual": {
     "programmers:12915": {
       "status": "doing",
@@ -26,6 +26,12 @@
       "updatedAt": "2026-11-18T04:56:57.764Z",
       "feel": "hard",
       "solvedAt": "2026-11-18T04:56:57.764Z"
+    },
+    "programmers:131705": {
+      "status": "done",
+      "memo": "",
+      "updatedAt": "2026-11-19T01:56:30.407Z",
+      "solvedAt": "2026-11-19T01:56:30.407Z"
     },
     "programmers:181947": {
       "status": "done",
